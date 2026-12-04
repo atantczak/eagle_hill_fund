@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/app.css">
+<title>About privacy · Love Notes</title>
+</head>
+<body>
+<main class="page prose">
+  <div class="mark"><svg viewBox="0 0 120 120" width="84" height="84" fill="none" aria-hidden="true">
+    <circle cx="60" cy="60" r="55" stroke="rgba(169,155,201,.35)" stroke-width="1.5"/>
+    <circle cx="50" cy="60" r="19" stroke="#a99bc9" stroke-width="3.5"/>
+    <circle cx="70" cy="60" r="19" stroke="#ece9f1" stroke-width="3.5" opacity=".9"/>
+  </svg></div>
+  <h1 class="title">About privacy</h1>
+  <div class="kicker">what is protected, and what is not</div>
+
+  <blockquote>Everything you write and every photo you add is encrypted on your device before it is uploaded. The key is part of your link and is never sent to the server. The person who runs this site stores scrambled data and cannot read it. Two things to know: your links are the only keys, so if you lose them your book is gone for good; and anyone you give a link to can open it, so share it only with your partner.</blockquote>
+
+  <h2>How it works</h2>
+  <p>When you create a book, your browser makes a random secret and puts it in your edit link, after the # sign. That part of a link is never sent to a web server. Your browser derives an encryption key from it and uses that key to scramble every letter, answer and photo before anything is uploaded. The reader link carries a second secret, derived from the first, that can read the book and send answers but cannot edit it.</p>
+
+  <h2>What the operator can and cannot see</h2>
+  <ul>
+    <li><strong>Cannot see:</strong> your letters, photos, captions, places, titles, your partner's answers, or which letters say what. Not in storage, logs or backups.</li>
+    <li><strong>Can see:</strong> that a book exists, how many encrypted files it has and how large they are, and when they changed. Addresses are only kept as a scrambled value that changes daily, to limit abuse.</li>
+  </ul>
+
+  <h2>Limits you should know about</h2>
+  <ul>
+    <li><strong>A lost link is a lost book.</strong> There are no accounts and no password reset. Nobody can recover it for you.</li>
+    <li><strong>Anyone holding a link has access.</strong> Treat the reader link like the letters themselves.</li>
+    <li><strong>Timed letters are sealed by the app, not by a vault.</strong> A reader with technical skill could read a sealed letter early. It is built for a gift, not for secrets from the person receiving it.</li>
+    <li><strong>You are trusting the code this site serves.</strong> As with any web app that encrypts in the browser, the encryption protects what is stored; it cannot protect against a site that deliberately serves altered code.</li>
+    <li><strong>This device remembers your link</strong> so that returning here works. On a shared device, clear this site's data when you are done.</li>
+  </ul>
+
+  <h2>Deleting a book</h2>
+  <p>The author can delete a book from the Book tab of the builder. That removes every encrypted file and the record that the book existed. If you have lost your edit link and want a book removed, contact the person who invited you.</p>
+
+  <div class="foot"><a href="/">Back to the start</a></div>
+</main>
+</body>
+</html>

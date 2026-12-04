@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/app.css">
+<title>Love Notes</title>
+</head>
+<body>
+<main class="page">
+  <div class="mark"><svg viewBox="0 0 120 120" width="84" height="84" fill="none" aria-hidden="true">
+    <circle cx="60" cy="60" r="55" stroke="rgba(169,155,201,.35)" stroke-width="1.5"/>
+    <circle cx="50" cy="60" r="19" stroke="#a99bc9" stroke-width="3.5"/>
+    <circle cx="70" cy="60" r="19" stroke="#ece9f1" stroke-width="3.5" opacity=".9"/>
+  </svg></div>
+  <h1 class="title">Love Notes</h1>
+  <div class="kicker">letters that arrive on time</div>
+  <p class="lede">Timed letters, small games and photo memories, made by one person for their partner. Private by design: everything is encrypted on your device.</p>
+
+  <section class="panel" id="resume" hidden>
+    <h3>On this device</h3>
+    <a class="btn primary block" id="resume-read" href="read" hidden>Keep reading</a>
+    <a class="btn block" id="resume-edit" href="edit" hidden>Keep building my book</a>
+  </section>
+
+  <section class="panel">
+    <h2>Open your link</h2>
+    <p>Paste the link you were sent, or the edit link you saved.</p>
+    <label class="f"><span>Your link</span>
+      <input type="text" id="link" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://…/read#v.…"></label>
+    <button class="btn primary block" id="open">Open</button>
+    <div class="error" id="link-error" hidden></div>
+  </section>
+
+  <section class="panel">
+    <h2>I have an invite code</h2>
+    <p>Make a book for your partner. You will get two links: one to edit, one to send.</p>
+    <a class="btn block" href="new">Start a book</a>
+  </section>
+
+  <div class="foot"><a href="privacy">About privacy</a></div>
+</main>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>

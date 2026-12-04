@@ -1,0 +1,1203 @@
+{
+ "v": 1,
+ "cards": [
+  {
+   "id": "opening-letter",
+   "title": "The opening letter",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Tell them why you made this.",
+   "prompts": [
+    "What made you want to do this now?",
+    "What do you hope they feel by the end?"
+   ],
+   "entry": {
+    "title": "Opening letter",
+    "body": "[Placeholder: rewrite in your own words] I made this because I wanted you to have something that arrives a little at a time.\n\nHere is why now, and what I hope you feel by the last one."
+   }
+  },
+  {
+   "id": "serialized-letter",
+   "title": "The serialized letter",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "One long letter split into parts that arrive over the trip.",
+   "prompts": [
+    "How you met.",
+    "A moment you knew.",
+    "What you want next."
+   ],
+   "entries": [
+    {
+     "title": "Letter, part 1",
+     "body": "[Placeholder: rewrite in your own words] Part one: how we met, the way I remember it."
+    },
+    {
+     "title": "Letter, part 2",
+     "body": "[Placeholder: rewrite in your own words] Part two: the moment I knew."
+    },
+    {
+     "title": "Letter, part 3",
+     "body": "[Placeholder: rewrite in your own words] Part three: what I want next, with you."
+    }
+   ]
+  },
+  {
+   "id": "know-me-quiz",
+   "title": "How well do you know me",
+   "module": "quiz",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "Multiple choice about you, with a custom reaction to each wrong answer.",
+   "prompts": [
+    "Your favorite memory of them.",
+    "Your go-to order.",
+    "The thing you would never admit."
+   ],
+   "entry": {
+    "title": "How well do you know me",
+    "arrivedLabel": "A quiz arrived",
+    "quiz": {
+     "question": "[Placeholder: rewrite in your own words] What is my go-to order?",
+     "options": [
+      {
+       "id": "A",
+       "text": "First choice"
+      },
+      {
+       "id": "B",
+       "text": "Second choice"
+      },
+      {
+       "id": "C",
+       "text": "Third choice"
+      }
+     ],
+     "correct": "B",
+     "correctMsg": "You do know me.",
+     "wrongMsg": "Close, but no.",
+     "burst": "flowers",
+     "reactions": {
+      "A": {
+       "msg": "That was one time.",
+       "burst": "tears"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "settle-it-with-math",
+   "title": "Settle it with math",
+   "module": "challenge",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A trick question decides an old argument, and you win either way.",
+   "prompts": [
+    "Which argument?",
+    "What do you say if they are right?",
+    "What do you say if they are wrong?"
+   ],
+   "entry": {
+    "title": "Settle it with math",
+    "body": "[Placeholder: rewrite in your own words] We are settling this the fair way: with arithmetic.",
+    "challenge": {
+     "lines": [
+      "A bat and a ball cost $1.10 together.",
+      "The bat costs $1.00 more than the ball.",
+      "How much is the ball?"
+     ],
+     "seconds": 15,
+     "accept": [
+      "0.05",
+      "$0.05",
+      ".05",
+      "5 cents",
+      "five cents"
+     ],
+     "rightMsg": "Fine. You win this one.",
+     "wrongMsg": "I WIN.",
+     "timeoutMsg": "Time is up. I win."
+    }
+   }
+  },
+  {
+   "id": "who-said-it",
+   "title": "Who said it",
+   "module": "vows",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Lines from your vows, texts, or cards; they guess the author.",
+   "prompts": [
+    "Six lines, mixed between you."
+   ],
+   "entry": {
+    "title": "Who said it",
+    "body": "[Placeholder: rewrite in your own words] Who said it? One guess per line.",
+    "vows": {
+     "names": [
+      "Me",
+      "You"
+     ],
+     "items": [
+      {
+       "q": "First line, in the exact words.",
+       "a": "Me"
+      },
+      {
+       "q": "Second line.",
+       "a": "You"
+      },
+      {
+       "q": "Third line.",
+       "a": "Me"
+      },
+      {
+       "q": "Fourth line.",
+       "a": "You"
+      },
+      {
+       "q": "Fifth line.",
+       "a": "You"
+      },
+      {
+       "q": "Sixth line.",
+       "a": "Me"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "hold-it",
+   "title": "Hold it",
+   "module": "hold",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "They hold a button for a number of seconds that means something.",
+   "prompts": [
+    "Why that number?",
+    "What appears when it opens?"
+   ],
+   "entry": {
+    "title": "Hold it",
+    "hold": {
+     "prompt": "[Placeholder: rewrite in your own words] Hold this for as many seconds as the number that matters to us.",
+     "button": "Press and hold",
+     "seconds": 7,
+     "caption": "Seven seconds",
+     "reveal": "[Placeholder: rewrite in your own words] What I wanted you to wait for.",
+     "burst": "kiss"
+    }
+   }
+  },
+  {
+   "id": "mirror-moment",
+   "title": "The mirror moment",
+   "module": "hold",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "Send them to a mirror first, then reveal what you see when you look at them.",
+   "prompts": [
+    "What should they notice?",
+    "What do you notice?"
+   ],
+   "entry": {
+    "title": "The mirror moment",
+    "body": "[Placeholder: rewrite in your own words] Go find a mirror. Take this with you. Look for a second before you do anything else.",
+    "hold": {
+     "prompt": "Now hold this while you look.",
+     "button": "Press and hold",
+     "seconds": 5,
+     "caption": "What I see",
+     "reveal": "[Placeholder: rewrite in your own words] Here is what I notice when I look at you.",
+     "burst": "kiss"
+    }
+   }
+  },
+  {
+   "id": "guess-what-i-said",
+   "title": "Guess what I said",
+   "module": "guesses",
+   "tone": [
+    "flirty",
+    "sweet"
+   ],
+   "pitch": "Questions about how you see them; they guess, then see your answer.",
+   "prompts": [
+    "What do you notice first?",
+    "When did they last stop you mid-sentence?"
+   ],
+   "entry": {
+    "title": "Guess what I said",
+    "body": "[Placeholder: rewrite in your own words] I answered these about you. Guess first, then tap.",
+    "guesses": {
+     "buttonLabel": "Guessed it? Tap.",
+     "items": [
+      {
+       "q": "What do I notice first?",
+       "a": "[Placeholder: rewrite in your own words] Your answer."
+      },
+      {
+       "q": "When did you last stop me mid-sentence?",
+       "a": "[Placeholder: rewrite in your own words] Your answer."
+      },
+      {
+       "q": "What do I brag about when you are not there?",
+       "a": "[Placeholder: rewrite in your own words] Your answer."
+      }
+     ],
+     "closing": "Every one of those is true."
+    }
+   }
+  },
+  {
+   "id": "intake-form",
+   "title": "The intake form",
+   "module": "form",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A mock official form for something unofficial.",
+   "prompts": [
+    "What is the form for?",
+    "What are the absurd options?",
+    "What happens when it is complete?"
+   ],
+   "entry": {
+    "title": "The intake form",
+    "form": {
+     "title": "[Placeholder: rewrite in your own words] Official Request Form",
+     "subtitle": "Complete all sections. Incomplete forms will be returned with a kiss.",
+     "fields": [
+      {
+       "label": "Nature of request",
+       "type": "single",
+       "options": [
+        "Dinner out",
+        "Dinner in",
+        "Surprise me"
+       ]
+      },
+      {
+       "label": "Acceptable bribes (select all that apply)",
+       "type": "multi",
+       "options": [
+        "Dessert",
+        "Back rub",
+        "Control of the remote"
+       ]
+      },
+      {
+       "label": "Additional comments",
+       "type": "text",
+       "placeholder": "Be specific"
+      }
+     ],
+     "closing": "Received. Processing time: immediate.",
+     "footnote": "This office reserves the right to exceed expectations."
+    },
+    "share": {
+     "heading": "Official Request Form: my answers",
+     "instruction": "Send it in."
+    }
+   }
+  },
+  {
+   "id": "open-before-midnight",
+   "title": "Open before midnight",
+   "module": "expires",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "A note that disappears if not opened in time.",
+   "prompts": [
+    "What is worth staying up for?",
+    "What does the expired message say?"
+   ],
+   "entry": {
+    "title": "Open before midnight",
+    "arrivedLabel": "Open this one now",
+    "body": "[Placeholder: rewrite in your own words] This one does not wait. Here is what was worth staying up for.",
+    "expiresIn": 10800000,
+    "expiredNote": "You were out too late. This one is gone."
+   }
+  },
+  {
+   "id": "countdown-home",
+   "title": "Countdown home",
+   "module": "countdown",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "A live clock to the moment you see each other.",
+   "prompts": [
+    "What happens at zero?",
+    "What changes as it gets close?"
+   ],
+   "entry": {
+    "title": "Countdown home",
+    "body": "[Placeholder: rewrite in your own words] I am counting too.",
+    "countdown": {
+     "targetIn": 259200000,
+     "label": "Until I see you",
+     "note": "Every second of it.",
+     "doneNote": "Look up."
+    }
+   }
+  },
+  {
+   "id": "name-that-day",
+   "title": "Name that day",
+   "module": "reveal",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A photo zooms out slowly while a clock runs; faster guesses get better grades.",
+   "prompts": [
+    "Which photo is hard at first and obvious at the end?",
+    "What words must the right answer contain?"
+   ],
+   "entry": {
+    "title": "Name that day",
+    "body": "[Placeholder: rewrite in your own words] Name the day this was taken as the photo zooms out. Choose the photo below.",
+    "reveal": {
+     "photo": null,
+     "prompt": "What was the occasion?",
+     "grades": [
+      [
+       20,
+       "A"
+      ],
+      [
+       30,
+       "B"
+      ],
+      [
+       40,
+       "C"
+      ],
+      [
+       50,
+       "D"
+      ]
+     ],
+     "failGrade": "F",
+     "needAll": [
+      [
+       "first",
+       "word"
+      ],
+      [
+       "second",
+       "word"
+      ]
+     ],
+     "partialMsg": "Warm.",
+     "wrongMsg": "No.",
+     "answer": "[Placeholder: rewrite in your own words] The real answer."
+    }
+   }
+  },
+  {
+   "id": "then-and-now",
+   "title": "Then and now",
+   "module": "memories",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Two photos from the same place years apart.",
+   "prompts": [
+    "What changed?",
+    "What did not?"
+   ],
+   "goto": "memories"
+  },
+  {
+   "id": "map-of-us",
+   "title": "The map of us",
+   "module": "memories",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Pin every photo so the map fills in over the trip.",
+   "prompts": [
+    "Which place surprises them?",
+    "Which pin has the best story?"
+   ],
+   "goto": "memories"
+  },
+  {
+   "id": "caption-contest",
+   "title": "Caption contest",
+   "module": "memories",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "Captions written as if you were annoyed, proud, or reporting for the news.",
+   "prompts": [
+    "Which photo deserves a headline?"
+   ],
+   "goto": "memories"
+  },
+  {
+   "id": "one-liner",
+   "title": "The one-liner",
+   "module": "text",
+   "tone": [
+    "sweet",
+    "funny",
+    "flirty"
+   ],
+   "pitch": "A single sentence timed for a specific moment in their day.",
+   "prompts": [
+    "Where will they be at that minute?",
+    "What would make them laugh there?"
+   ],
+   "entry": {
+    "title": "The one-liner",
+    "body": "[Placeholder: rewrite in your own words] One sentence, timed for exactly where you are right now."
+   }
+  },
+  {
+   "id": "small-dare",
+   "title": "A small dare",
+   "module": "text",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "One tiny thing to do that takes under a minute and needs no reply.",
+   "prompts": [
+    "Order something.",
+    "Wear something.",
+    "Notice something."
+   ],
+   "entry": {
+    "title": "A small dare",
+    "body": "[Placeholder: rewrite in your own words] A small dare. It takes under a minute and you do not have to tell me how it went.\n\nOrder the thing you never order."
+   }
+  },
+  {
+   "id": "picture-this",
+   "title": "Picture this",
+   "module": "text",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "Describe a scene set exactly where they are right now.",
+   "prompts": [
+    "What can they see from there?",
+    "Where are you in the scene?"
+   ],
+   "entry": {
+    "title": "Picture this",
+    "body": "[Placeholder: rewrite in your own words] Picture this. You are right where you are now, and you can see the same things you see now.\n\nHere is where I am in the scene."
+   }
+  },
+  {
+   "id": "past-me-roast",
+   "title": "The past-me roast",
+   "module": "text",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A list of reasons the earlier version of you did not deserve them.",
+   "prompts": [
+    "What were you bad at?",
+    "What have you fixed?"
+   ],
+   "entry": {
+    "title": "The past-me roast",
+    "body": "[Placeholder: rewrite in your own words] Reasons the earlier version of me did not deserve you:",
+    "bullets": [
+     "Something I was bad at.",
+     "Something I have since fixed.",
+     "Something I am still working on."
+    ],
+    "outro": "Thank you for waiting it out."
+   }
+  },
+  {
+   "id": "what-is-coming",
+   "title": "What is coming",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "The trips and plans ahead, for the last day.",
+   "prompts": [
+    "What is booked?",
+    "What is still a dream?"
+   ],
+   "entry": {
+    "title": "What is coming",
+    "body": "[Placeholder: rewrite in your own words] Here is what is ahead of us:",
+    "bullets": [
+     "Something already booked.",
+     "Something we keep talking about.",
+     "Something that is still a dream."
+    ],
+    "outro": "I want all of it with you."
+   }
+  },
+  {
+   "id": "thank-you-for",
+   "title": "Thank you for",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Specific, unglamorous things they do.",
+   "prompts": [
+    "What do they do that nobody sees?"
+   ],
+   "entry": {
+    "title": "Thank you for",
+    "body": "[Placeholder: rewrite in your own words] Thank you for the things nobody sees:",
+    "bullets": [
+     "A small thing you do every day.",
+     "A thing you did once that I still think about.",
+     "A thing you do without being asked."
+    ]
+   }
+  },
+  {
+   "id": "schedule-tease",
+   "title": "The schedule tease",
+   "module": "text",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "Tell them when the next one arrives and nothing else.",
+   "prompts": [
+    "How much can you hint without giving it away?"
+   ],
+   "entry": {
+    "title": "The schedule tease",
+    "body": "[Placeholder: rewrite in your own words] The next one arrives tonight. That is all I am going to say about it."
+   }
+  },
+  {
+   "id": "sass-lines",
+   "title": "Sass lines",
+   "module": "settings",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "The messages shown when they tap something still sealed.",
+   "prompts": [
+    "What would you say if you caught them peeking?"
+   ],
+   "sass": [
+    "Not yet.",
+    "Patience.",
+    "Nice try.",
+    "I saw that.",
+    "Still sealed. Still no."
+   ]
+  },
+  {
+   "id": "last-entry",
+   "title": "The last entry",
+   "module": "countdown",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "End by pointing forward, not back.",
+   "prompts": [
+    "What is the first thing you will do together?",
+    "What do you want them to remember from this?"
+   ],
+   "entry": {
+    "title": "The last entry",
+    "body": "[Placeholder: rewrite in your own words] This is the last one, and it is not really an ending.\n\nHere is the first thing we are doing when I see you.",
+    "countdown": {
+     "targetIn": 86400000,
+     "label": "Until then",
+     "note": "Not long now.",
+     "doneNote": "Come find me."
+    }
+   }
+  },
+  {
+   "id": "two-truths",
+   "title": "Two truths and a lie",
+   "module": "quiz",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "Three statements about you. They pick the lie.",
+   "prompts": [
+    "Which true thing sounds made up?",
+    "Which lie sounds exactly like you?"
+   ],
+   "entry": {
+    "title": "Two truths and a lie",
+    "quiz": {
+     "question": "[Placeholder: rewrite in your own words] Two of these are true. Which one did I make up?",
+     "options": [
+      {
+       "id": "A",
+       "text": "A true thing that sounds made up"
+      },
+      {
+       "id": "B",
+       "text": "The lie"
+      },
+      {
+       "id": "C",
+       "text": "Another true thing"
+      }
+     ],
+     "correct": "B",
+     "correctMsg": "You know me too well.",
+     "wrongMsg": "That one actually happened.",
+     "burst": "flowers",
+     "reactions": {}
+    }
+   }
+  },
+  {
+   "id": "first-impression",
+   "title": "The first-impression confession",
+   "module": "guesses",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "What you really thought the first time you saw them.",
+   "prompts": [
+    "What did you notice?",
+    "What did you get wrong about them?"
+   ],
+   "entry": {
+    "title": "First impressions",
+    "body": "[Placeholder: rewrite in your own words] Guess what I thought the first time I saw you. Then tap.",
+    "guesses": {
+     "buttonLabel": "Guessed it? Tap.",
+     "items": [
+      {
+       "q": "What did I notice first?",
+       "a": "[Placeholder: rewrite in your own words] Your answer."
+      },
+      {
+       "q": "What did I get completely wrong about you?",
+       "a": "[Placeholder: rewrite in your own words] Your answer."
+      }
+     ],
+     "closing": "I have never been happier to be wrong."
+    }
+   }
+  },
+  {
+   "id": "rate-my-memory",
+   "title": "Rate my memory",
+   "module": "form",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "You describe a shared memory; they grade how accurately you told it.",
+   "prompts": [
+    "Which story do you two tell differently?",
+    "What detail do you always get wrong?"
+   ],
+   "entry": {
+    "title": "Rate my memory",
+    "body": "[Placeholder: rewrite in your own words] Here is how I remember that night. Grade me.",
+    "form": {
+     "title": "Memory accuracy report",
+     "subtitle": "Be honest. I can take it.",
+     "fields": [
+      {
+       "label": "Overall accuracy",
+       "type": "single",
+       "options": [
+        "Exactly right",
+        "Mostly right",
+        "That is not what happened"
+       ]
+      },
+      {
+       "label": "Details I got wrong (select all that apply)",
+       "type": "multi",
+       "options": [
+        "The place",
+        "The weather",
+        "Who said it first"
+       ]
+      },
+      {
+       "label": "The part I left out",
+       "type": "text",
+       "placeholder": "Go on"
+      }
+     ],
+     "closing": "Noted. The record has been corrected.",
+     "footnote": ""
+    }
+   }
+  },
+  {
+   "id": "apology-owed",
+   "title": "The apology you are owed",
+   "module": "text",
+   "tone": [
+    "funny",
+    "sweet"
+   ],
+   "pitch": "A formal apology for something small you never owned up to.",
+   "prompts": [
+    "What did you do?",
+    "Why did it take this long?"
+   ],
+   "entry": {
+    "title": "The apology you are owed",
+    "body": "[Placeholder: rewrite in your own words] I owe you an apology, and it is overdue.\n\nHere is what I did, and here is why it took me this long to admit it."
+   }
+  },
+  {
+   "id": "close-up",
+   "title": "The close-up",
+   "module": "reveal",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "A tight crop of somewhere that matters. They name the place.",
+   "prompts": [
+    "Which place would they know from a corner of it?",
+    "What is the story of that place?"
+   ],
+   "entry": {
+    "title": "The close-up",
+    "body": "[Placeholder: rewrite in your own words] You know this place. Name it as the photo zooms out. Choose the photo below.",
+    "reveal": {
+     "photo": null,
+     "prompt": "Where is this?",
+     "grades": [
+      [
+       15,
+       "A"
+      ],
+      [
+       25,
+       "B"
+      ],
+      [
+       35,
+       "C"
+      ],
+      [
+       45,
+       "D"
+      ]
+     ],
+     "failGrade": "F",
+     "needAll": [
+      [
+       "place",
+       "name"
+      ]
+     ],
+     "partialMsg": "Close.",
+     "wrongMsg": "Not there.",
+     "answer": "[Placeholder: rewrite in your own words] Where it is and why it matters."
+    }
+   }
+  },
+  {
+   "id": "thirty-second-trivia",
+   "title": "Thirty-second trivia",
+   "module": "challenge",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "One fact about the two of you, against the clock.",
+   "prompts": [
+    "Which date or number should they know cold?",
+    "What do they win?"
+   ],
+   "entry": {
+    "title": "Thirty-second trivia",
+    "body": "[Placeholder: rewrite in your own words] You have thirty seconds. No looking it up.",
+    "challenge": {
+     "lines": [
+      "What year did we first meet?"
+     ],
+     "seconds": 30,
+     "accept": [
+      "2020"
+     ],
+     "rightMsg": "Correct. Claim your prize in person.",
+     "wrongMsg": "We will be discussing this.",
+     "timeoutMsg": "Out of time. We will be discussing this."
+    }
+   }
+  },
+  {
+   "id": "never-said",
+   "title": "Things I never said out loud",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Small true things you think and do not say.",
+   "prompts": [
+    "What do you think when they walk in?",
+    "What do you admire that you never mention?"
+   ],
+   "entry": {
+    "title": "Things I never said out loud",
+    "body": "[Placeholder: rewrite in your own words] Things I think and never say:",
+    "bullets": [
+     "Something I think when you walk in.",
+     "Something I admire about how you handle things.",
+     "Something I noticed years ago and still notice."
+    ],
+    "outro": "Now I have said them."
+   }
+  },
+  {
+   "id": "hold-for-punchline",
+   "title": "Hold for the punchline",
+   "module": "hold",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A joke with the punchline locked behind a long hold.",
+   "prompts": [
+    "Which joke of yours do they pretend not to like?",
+    "How long can you make them wait?"
+   ],
+   "entry": {
+    "title": "Hold for the punchline",
+    "hold": {
+     "prompt": "[Placeholder: rewrite in your own words] The setup of the joke goes here.",
+     "button": "Hold for the punchline",
+     "seconds": 8,
+     "caption": "You waited for this",
+     "reveal": "[Placeholder: rewrite in your own words] The punchline.",
+     "burst": "tears"
+    }
+   }
+  },
+  {
+   "id": "one-song",
+   "title": "One song",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Name one song and say exactly why it is theirs.",
+   "prompts": [
+    "Where were you when it became their song?",
+    "Which line is the reason?"
+   ],
+   "entry": {
+    "title": "One song",
+    "body": "[Placeholder: rewrite in your own words] Put this song on before you read the rest: [song title].\n\nHere is the line that makes it yours, and where I was the first time I knew it."
+   }
+  },
+  {
+   "id": "tomorrows-plan",
+   "title": "Tomorrow's plan",
+   "module": "form",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "They choose the details of a date and send the order back.",
+   "prompts": [
+    "What are you offering?",
+    "Which option do you hope they pick?"
+   ],
+   "entry": {
+    "title": "Tomorrow's plan",
+    "body": "[Placeholder: rewrite in your own words] Tomorrow night is yours. Place your order.",
+    "form": {
+     "title": "Tomorrow night",
+     "subtitle": "Choose carefully. I will follow it exactly.",
+     "fields": [
+      {
+       "label": "Where",
+       "type": "single",
+       "options": [
+        "Out somewhere new",
+        "Our usual place",
+        "Stay in"
+       ]
+      },
+      {
+       "label": "What I should wear",
+       "type": "single",
+       "options": [
+        "The one you like",
+        "Surprise me"
+       ]
+      },
+      {
+       "label": "Anything else I should know",
+       "type": "text",
+       "placeholder": "Requests welcome"
+      }
+     ],
+     "closing": "Order received. See you tomorrow.",
+     "footnote": ""
+    }
+   }
+  },
+  {
+   "id": "last-night-recap",
+   "title": "Last night, recapped",
+   "module": "quiz",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "A quiz about something that happened yesterday.",
+   "prompts": [
+    "What happened that only you two saw?",
+    "Which wrong answer is the funniest?"
+   ],
+   "entry": {
+    "title": "Last night, recapped",
+    "quiz": {
+     "question": "[Placeholder: rewrite in your own words] What was the best part of last night?",
+     "options": [
+      {
+       "id": "A",
+       "text": "The obvious answer"
+      },
+      {
+       "id": "B",
+       "text": "The real answer"
+      },
+      {
+       "id": "C",
+       "text": "The thing that went wrong"
+      }
+     ],
+     "correct": "B",
+     "correctMsg": "Exactly.",
+     "wrongMsg": "Think harder.",
+     "burst": "kiss",
+     "reactions": {
+      "C": {
+       "msg": "We agreed never to mention that.",
+       "burst": "crying"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "good-morning",
+   "title": "The good-morning note",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "A short note set to arrive right when they wake up.",
+   "prompts": [
+    "What time do they reach for their phone?",
+    "What is the first thing you want them to read?"
+   ],
+   "entry": {
+    "title": "Good morning",
+    "arrivedLabel": "Good morning",
+    "body": "[Placeholder: rewrite in your own words] Good morning. Before anything else today, read this."
+   }
+  },
+  {
+   "id": "compliment-countdown",
+   "title": "The compliment countdown",
+   "module": "countdown",
+   "tone": [
+    "flirty"
+   ],
+   "pitch": "A clock running down to a compliment you will deliver in person.",
+   "prompts": [
+    "What are you going to say?",
+    "When will you say it?"
+   ],
+   "entry": {
+    "title": "The compliment countdown",
+    "body": "[Placeholder: rewrite in your own words] When this reaches zero I am going to tell you something to your face. Be nearby.",
+    "countdown": {
+     "targetIn": 21600000,
+     "label": "Until I say it",
+     "note": "No hints.",
+     "doneNote": "Come here."
+    }
+   }
+  },
+  {
+   "id": "finish-my-sentence",
+   "title": "Finish my sentence",
+   "module": "guesses",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "You start sentences about the two of you. They guess the ending.",
+   "prompts": [
+    "Which of your habits could they finish?",
+    "Which ending will surprise them?"
+   ],
+   "entry": {
+    "title": "Finish my sentence",
+    "body": "[Placeholder: rewrite in your own words] Finish each sentence the way I would. Then tap.",
+    "guesses": {
+     "buttonLabel": "Finished it? Tap.",
+     "items": [
+      {
+       "q": "The thing I will never understand about you is…",
+       "a": "[Placeholder: rewrite in your own words] Your ending."
+      },
+      {
+       "q": "If we had one free day, I would…",
+       "a": "[Placeholder: rewrite in your own words] Your ending."
+      },
+      {
+       "q": "I knew we were a good idea when…",
+       "a": "[Placeholder: rewrite in your own words] Your ending."
+      }
+     ],
+     "closing": "You finish most of them anyway."
+    }
+   }
+  },
+  {
+   "id": "inside-joke-index",
+   "title": "The inside-joke index",
+   "module": "vows",
+   "tone": [
+    "funny"
+   ],
+   "pitch": "Your running jokes, as quotes. They say who started each one.",
+   "prompts": [
+    "Which joke is oldest?",
+    "Which one do you both claim?"
+   ],
+   "entry": {
+    "title": "The inside-joke index",
+    "body": "[Placeholder: rewrite in your own words] Who started it? Be honest.",
+    "vows": {
+     "names": [
+      "Me",
+      "You"
+     ],
+     "items": [
+      {
+       "q": "An inside joke, quoted exactly.",
+       "a": "Me"
+      },
+      {
+       "q": "Another one.",
+       "a": "You"
+      },
+      {
+       "q": "The one we both claim.",
+       "a": "You"
+      },
+      {
+       "q": "The oldest one.",
+       "a": "Me"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "time-capsule",
+   "title": "The time capsule",
+   "module": "text",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "A letter set to unlock far in the future, in a chapter of its own.",
+   "prompts": [
+    "What will be different by then?",
+    "What do you want them to remember about right now?"
+   ],
+   "entry": {
+    "title": "The time capsule",
+    "arrivedLabel": "From a year ago",
+    "body": "[Placeholder: rewrite in your own words] I wrote this a year before you are reading it. Here is what today was like, and what I hope is true by now.",
+    "unlockIn": 31536000000
+   }
+  },
+  {
+   "id": "blow-a-kiss",
+   "title": "Blow me a kiss",
+   "module": "photoAsk",
+   "tone": [
+    "flirty",
+    "sweet"
+   ],
+   "pitch": "A short note, then ask for a photo of them blowing you a kiss.",
+   "prompts": [
+    "What would you say right before asking?",
+    "What do you want them to know you will do with it?"
+   ],
+   "entry": {
+    "title": "Blow me a kiss",
+    "body": "[Placeholder: rewrite in your own words] I have been thinking about you all day. One small request.",
+    "photoAsk": {
+     "prompt": "[Placeholder: rewrite in your own words] Send me a photo of you blowing me a kiss.",
+     "button": "Send the kiss",
+     "thanks": "[Placeholder: rewrite in your own words] Caught it. Keeping this one."
+    }
+   }
+  },
+  {
+   "id": "right-now",
+   "title": "What you look like right now",
+   "module": "photoAsk",
+   "tone": [
+    "sweet",
+    "funny"
+   ],
+   "pitch": "No posing, no fixing anything. A photo of exactly this moment.",
+   "prompts": [
+    "Why do you want the unposed version?",
+    "What do you miss about ordinary moments with them?"
+   ],
+   "entry": {
+    "title": "Right now",
+    "body": "[Placeholder: rewrite in your own words] I do not want the good photo. I want the real one.",
+    "photoAsk": {
+     "prompt": "[Placeholder: rewrite in your own words] Take a photo of you right now, exactly as you are. No fixing anything.",
+     "button": "Take it now",
+     "thanks": "[Placeholder: rewrite in your own words] Perfect. That is the one I wanted."
+    }
+   }
+  },
+  {
+   "id": "the-view",
+   "title": "Show me your view",
+   "module": "photoAsk",
+   "tone": [
+    "sweet"
+   ],
+   "pitch": "Ask to see what they are looking at, so you can picture where they are.",
+   "prompts": [
+    "Where do you imagine them when you are apart?",
+    "What would you show them from where you are?"
+   ],
+   "entry": {
+    "title": "Your view",
+    "body": "[Placeholder: rewrite in your own words] I keep trying to picture where you are when you read these.",
+    "photoAsk": {
+     "prompt": "[Placeholder: rewrite in your own words] Show me what you can see from where you are sitting.",
+     "button": "Send your view",
+     "thanks": "[Placeholder: rewrite in your own words] Now I can picture it."
+    }
+   }
+  }
+ ]
+}
