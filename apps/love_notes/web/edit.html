@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Builder · Love Notes</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="shell" hidden>
+  <header class="topbar">
+    <div class="topbar-in">
+      <div class="topbar-row">
+        <h1 id="book-title">&nbsp;</h1>
+        <span class="status saved" id="status" role="status">Saved</span>
+      </div>
+      <nav class="tabs" aria-label="Sections">
+        <button class="tab" data-tab="book" type="button">Book</button>
+        <button class="tab" data-tab="chapters" type="button">Chapters</button>
+        <button class="tab" data-tab="answers" type="button">Answers</button>
+        <button class="tab" data-tab="ideas" type="button">Ideas</button>
+      </nav>
+    </div>
+  </header>
+  <main class="page wide">
+    <div class="panel notice" id="notice" hidden></div>
+    <div id="view"></div>
+  </main>
+</div>
+<main class="page" id="fatal" hidden></main>
+<script type="module" src="js/builder/main.js"></script>
+</body>
+</html>

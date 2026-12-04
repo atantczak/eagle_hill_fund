@@ -1,0 +1,273 @@
+{
+ "id": "demo",
+ "title": "Demo Chapter",
+ "subtitle": "every module, generic content",
+ "footer": "For you",
+ "dayLabels": [
+  "Friday",
+  "Saturday",
+  "Sunday"
+ ],
+ "sass": [
+  "Not yet.",
+  "Patience.",
+  "Nice try."
+ ],
+ "memoryRelease": {
+  "firstBatch": 2,
+  "seed": 42
+ },
+ "entries": [
+  {
+   "id": "D01",
+   "day": 0,
+   "time": 1767362400000,
+   "body": "A plain letter. Line breaks are preserved.\n\nSecond paragraph.",
+   "bullets": [
+    "A bullet",
+    "Another bullet",
+    "— an indented sub-point"
+   ],
+   "outro": "A closing line after the bullets."
+  },
+  {
+   "id": "D02",
+   "day": 0,
+   "time": 1767373200000,
+   "arrivedLabel": "A quiz arrived",
+   "quiz": {
+    "question": "Where was our first date?",
+    "options": [
+     {
+      "id": "A",
+      "text": "The coffee place"
+     },
+     {
+      "id": "B",
+      "text": "The taco truck"
+     },
+     {
+      "id": "C",
+      "text": "The bookstore"
+     }
+    ],
+    "correct": "B",
+    "correctMsg": "Correct.",
+    "wrongMsg": "Close, but no.",
+    "burst": "flowers",
+    "reactions": {
+     "A": {
+      "msg": "That was the second date.",
+      "burst": "tears"
+     }
+    }
+   }
+  },
+  {
+   "id": "D03",
+   "day": 0,
+   "time": 1767394800000,
+   "hold": {
+    "prompt": "Press and hold until it opens.",
+    "button": "Press and hold",
+    "seconds": 3,
+    "caption": "Three seconds",
+    "reveal": "Text revealed after the hold completes.",
+    "burst": "kiss"
+   }
+  },
+  {
+   "id": "D04",
+   "day": 1,
+   "time": 1767448800000,
+   "body": "Settle an argument with arithmetic.",
+   "challenge": {
+    "lines": [
+     "A bat and a ball cost $1.10 together.",
+     "The bat costs $1.00 more than the ball.",
+     "How much is the ball?"
+    ],
+    "seconds": 15,
+    "accept": [
+     "0.05",
+     "$0.05",
+     ".05",
+     "5 cents",
+     "five cents"
+    ],
+    "rightMsg": "Fine. You win.",
+    "wrongMsg": "I WIN",
+    "timeoutMsg": "TIME'S UP. I WIN."
+   }
+  },
+  {
+   "id": "D05",
+   "day": 1,
+   "time": 1767459600000,
+   "body": "Who said it? One guess per line.",
+   "vows": {
+    "names": [
+     "Me",
+     "You"
+    ],
+    "items": [
+     {
+      "q": "I'll drive, you navigate.",
+      "a": "Me"
+     },
+     {
+      "q": "We are not lost.",
+      "a": "You"
+     }
+    ]
+   }
+  },
+  {
+   "id": "D06",
+   "day": 1,
+   "time": 1767470400000,
+   "form": {
+    "title": "A short form",
+    "subtitle": "Answers can be copied or texted back.",
+    "fields": [
+     {
+      "label": "Pick one",
+      "type": "single",
+      "options": [
+       "Option one",
+       "Option two"
+      ]
+     },
+     {
+      "label": "Pick any",
+      "type": "multi",
+      "options": [
+       "A",
+       "B",
+       "C"
+      ]
+     },
+     {
+      "label": "Anything else?",
+      "type": "text",
+      "placeholder": "Type here"
+     }
+    ],
+    "closing": "Form complete.",
+    "footnote": "Fine print."
+   },
+   "share": {
+    "heading": "My answers",
+    "instruction": "Send these back."
+   }
+  },
+  {
+   "id": "D07",
+   "day": 1,
+   "time": 1767481200000,
+   "body": "Guess the occasion as the photo zooms out.",
+   "reveal": {
+    "img": "img/p2.webp",
+    "prompt": "What is this?",
+    "grades": [
+     [
+      20,
+      "A"
+     ],
+     [
+      30,
+      "B"
+     ],
+     [
+      40,
+      "C"
+     ],
+     [
+      50,
+      "D"
+     ]
+    ],
+    "failGrade": "F",
+    "needAll": [
+     [
+      "red",
+      "pink",
+      "gradient"
+     ]
+    ],
+    "partialMsg": "Warm.",
+    "wrongMsg": "No.",
+    "answer": "A placeholder gradient."
+   }
+  },
+  {
+   "id": "D08",
+   "day": 2,
+   "time": 1767535200000,
+   "body": "Guess what I said, then tap.",
+   "guesses": {
+    "buttonLabel": "Guessed it? Tap.",
+    "items": [
+     {
+      "q": "What do I notice first?",
+      "a": "Your laugh."
+     },
+     {
+      "q": "Best trip so far?",
+      "a": "The one with the ferry."
+     }
+    ],
+    "closing": "See you soon."
+   },
+   "countdown": {
+    "target": "2099-01-01T00:00:00Z",
+    "label": "Until the next one",
+    "note": "Counting."
+   }
+  },
+  {
+   "id": "D09",
+   "day": 2,
+   "time": 1767546000000,
+   "art": "family-globe",
+   "body": "An entry with an SVG drawing from assets/art.json."
+  },
+  {
+   "id": "D10",
+   "day": 2,
+   "time": 4070908800000,
+   "body": "Sealed until 2099. Shows the locked state and the next-arrival line."
+  }
+ ],
+ "memories": [
+  {
+   "title": "First photo",
+   "date": "June 1, 2020",
+   "text": "A caption.",
+   "img": "img/p1.webp",
+   "loc": {
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "place": "Seattle, Washington"
+   },
+   "info": "Text behind the ! button."
+  },
+  {
+   "title": "Second photo",
+   "date": "July 4, 2021",
+   "text": "",
+   "img": "img/p2.webp",
+   "loc": {
+    "lat": 40.7128,
+    "lng": -74.006,
+    "place": "New York, New York"
+   }
+  },
+  {
+   "title": "Third photo",
+   "date": "May 9, 2022",
+   "text": "No map pin on this one.",
+   "img": "img/p3.webp"
+  }
+ ]
+}

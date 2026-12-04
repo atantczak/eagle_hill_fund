@@ -1,0 +1,14 @@
+{
+  "name": "love-notes",
+  "private": true,
+  "type": "module",
+  "description": "Dev tooling only. The app itself is plain ES modules with no build step and no dependencies.",
+  "scripts": {
+    "test:unit": "node --test 'tests/unit/*.test.mjs'",
+    "test:e2e": "playwright test",
+    "dev": "../../.venv311/bin/python dev/server.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

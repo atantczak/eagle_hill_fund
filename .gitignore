@@ -26,3 +26,12 @@ infra/studio/launchd/
 infra/aws/site/terraform/.terraform/
 infra/aws/site/terraform/*.tfstate*
 infra/aws/site/terraform/*tfplan*
+
+# love-notes stack and app tooling
+infra/aws/love_notes/terraform/.terraform/
+infra/aws/love_notes/terraform/.build/
+infra/aws/love_notes/terraform/*.tfstate*
+infra/aws/love_notes/terraform/*tfplan*
+apps/love_notes/node_modules/
+apps/love_notes/test-results/
+apps/love_notes/playwright-report/

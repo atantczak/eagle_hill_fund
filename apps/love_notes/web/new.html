@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16141b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/app.css">
+<title>Start a book · Love Notes</title>
+</head>
+<body>
+<main class="page">
+  <div class="mark"><svg viewBox="0 0 120 120" width="84" height="84" fill="none" aria-hidden="true">
+    <circle cx="60" cy="60" r="55" stroke="rgba(169,155,201,.35)" stroke-width="1.5"/>
+    <circle cx="50" cy="60" r="19" stroke="#a99bc9" stroke-width="3.5"/>
+    <circle cx="70" cy="60" r="19" stroke="#ece9f1" stroke-width="3.5" opacity=".9"/>
+  </svg></div>
+  <h1 class="title">Start a book</h1>
+  <div class="kicker">for your partner</div>
+
+  <section class="panel" id="step-invite">
+    <h2>Your invite</h2>
+    <p>Books are created by invitation.</p>
+    <label class="f"><span>Invite code</span>
+      <input type="text" id="invite" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"></label>
+    <label class="check"><input type="checkbox" id="adult">
+      <span>I am 18 or older, and I am making this for my adult partner.</span></label>
+    <button class="btn primary block" id="create" disabled>Create my book</button>
+    <div class="error" id="create-error" hidden></div>
+    <p class="muted small" id="privacy-copy">Everything you write and every photo you add is encrypted on your device before it is uploaded. The key is part of your link and is never sent to the server. The person who runs this site stores scrambled data and cannot read it. Two things to know: your links are the only keys, so if you lose them your book is gone for good; and anyone you give a link to can open it, so share it only with your partner. <a href="privacy">About privacy</a></p>
+  </section>
+
+  <section id="step-links" hidden>
+    <div class="panel">
+      <h3>Your edit link · keep this private</h3>
+      <code class="linkbox" id="edit-link"></code>
+      <button class="btn small" id="copy-edit">Copy edit link</button>
+    </div>
+    <div class="panel">
+      <h3>Reader link · send this to your partner</h3>
+      <code class="linkbox" id="read-link"></code>
+      <button class="btn small" id="copy-read">Copy reader link</button>
+    </div>
+    <div class="panel notice">
+      <p id="warning">These links are the only keys. There is no password reset. If you lose the edit link, the book cannot be recovered by anyone, including the person who runs this site.</p>
+      <a class="btn block" id="mail" href="#">Email these to myself</a>
+      <label class="check"><input type="checkbox" id="ack">
+        <span>I have saved my edit link somewhere safe.</span></label>
+      <a class="btn primary block" id="continue" href="edit" aria-disabled="true">Continue to my book</a>
+    </div>
+  </section>
+
+  <div class="foot"><a href="/">Back</a></div>
+</main>
+<script type="module" src="js/new.js"></script>
+</body>
+</html>

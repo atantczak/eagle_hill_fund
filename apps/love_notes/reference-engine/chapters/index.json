@@ -1,0 +1,13 @@
+{
+ "title": "Love Notes",
+ "subtitle": "demo",
+ "chapters": [
+  {
+   "id": "demo",
+   "title": "Demo Chapter",
+   "blurb": "Every module with generic content.",
+   "date": "2026",
+   "cover": "chapters/demo/img/p1.webp"
+  }
+ ]
+}
